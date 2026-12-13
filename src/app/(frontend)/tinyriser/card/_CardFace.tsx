@@ -53,6 +53,18 @@ export function CardFace() {
         >
           deployonfri.day/thinkcentre
         </p>
+        <p
+          style={{
+            fontSize: '4.5pt',
+            color: '#9ca3af',
+            textAlign: 'center',
+            margin: 0,
+            fontFamily: mono,
+            lineHeight: 1.4,
+          }}
+        >
+          compatibility · builds · setup
+        </p>
       </div>
 
       {/* Right: text */}
@@ -102,9 +114,9 @@ export function CardFace() {
               fontFamily: mono,
             }}
           >
-            Design by WifiCable — made & assembled by Norbert in Sweden.
-            Questions?{' '}
-            <span style={{ color: '#111111', fontWeight: 700 }}>deployonfri.day/contact</span>
+            Design by WifiCable.
+            Happy with it?{' '}
+            <span style={{ color: '#111111', fontWeight: 700 }}>Leave a review on Tindie</span>
           </p>
         </div>
       </div>
