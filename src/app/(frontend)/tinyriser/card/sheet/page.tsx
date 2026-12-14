@@ -104,8 +104,8 @@ export default function TinyRiserCardSheetPage() {
           <div className="border border-border rounded-sm p-4 flex items-start gap-4">
             <span className="font-mono text-xs text-muted-foreground w-12 shrink-0 pt-0.5">step 2</span>
             <div className="flex flex-col gap-1">
-              <p className="text-sm font-mono">Flip the sheet on the long edge and put it back in the tray.</p>
-              <p className="text-xs font-mono text-muted-foreground">Portrait · long edge = the tall side</p>
+              <p className="text-sm font-mono">Put the sheet back in the tray, turned around lengthwise (180°).</p>
+              <p className="text-xs font-mono text-muted-foreground">The top edge of the fronts goes in at the bottom</p>
             </div>
           </div>
 
